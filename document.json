@@ -1,0 +1,3713 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "《医学部学年及学期試業規則之件》（東京大學文書館 S0001/Mo077/0066）轉錄 / Regulations for Annual and Term Examinations of the Medical Faculty: Transcription from The University of Tokyo Archives",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "医学部学年及学期試業規則之件",
+    "catalogue": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/5fb2a569-cd2d-441e-b089-52a9c553cde2",
+    "manifest": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/manifest",
+    "manifest_sha256": "2ad304387097f70c8ed0bed4cc6aaaa7cd460071d62ad4faa2fbf9a4c4eebc36",
+    "institution": "The University of Tokyo Archives",
+    "shelfmark": "S0001/Mo077/0066",
+    "language": "ja"
+  },
+  "pages": [
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p1",
+      "label": "1",
+      "image_sha256": "abd4ebb6795c31e534b79c3c2ca7775e71acff64f98c7c0e0f90e99b1d42aa15",
+      "state": "reviewed",
+      "note": "右葉藍規線內為空白本面與透墨，不重錄透印；紙緣印字/圈記屬副文。左葉為呈核路由、兩欄正文與朱押、印記；日期/葉碼核實，紙裂與小字難讀處留疑。",
+      "columns": [
+        {
+          "id": "p0001-u001",
+          "layer": "paratext",
+          "text": "總理",
+          "in_reading": false,
+          "bbox": [
+            619,
+            250,
+            650,
+            310
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u002",
+          "layer": "paratext",
+          "text": "仝心得",
+          "in_reading": false,
+          "bbox": [
+            567,
+            251,
+            603,
+            329
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u003",
+          "layer": "paratext",
+          "text": "仝補助",
+          "in_reading": false,
+          "bbox": [
+            509,
+            250,
+            543,
+            334
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u004",
+          "layer": "paratext",
+          "text": "幹事",
+          "in_reading": false,
+          "bbox": [
+            450,
+            290,
+            483,
+            367
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u005",
+          "layer": "paratext",
+          "text": "醫學部長",
+          "in_reading": false,
+          "bbox": [
+            387,
+            285,
+            426,
+            426
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u006",
+          "layer": "main",
+          "text": "醫學部醫學々生學年及學期試業規則別册之通",
+          "in_reading": true,
+          "bbox": [
+            329,
+            249,
+            371,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u007",
+          "layer": "main",
+          "text": "諮詢總會ニ於テ議決相成候間右御認可ニ相成哉果シテ",
+          "in_reading": true,
+          "bbox": [
+            264,
+            246,
+            310,
+            809
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 24,
+              "reason": "草書會名前兩字與後段牽筆不明；未據語意擅改",
+              "candidates": [
+                "諮詢",
+                "諸部",
+                "候間",
+                "成哉果シテ"
+              ],
+              "reading": "諮詢總會ニ於テ議決相成候間右御認可ニ相成哉果シテ"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 24,
+              "reason": "末列跨至紙裂下緣，不確可辨筆量",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u008",
+          "layer": "paratext",
+          "text": "明治十七年十一月八日",
+          "in_reading": false,
+          "bbox": [
+            647,
+            357,
+            666,
+            526
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reason": "月前兩細筆草書貼格，十一與二仍留疑",
+              "candidates": [
+                "十一月",
+                "二月"
+              ],
+              "reading": "明治十七年十一月八日"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u009",
+          "layer": "paratext",
+          "text": "庶務課",
+          "in_reading": false,
+          "bbox": [
+            563,
+            515,
+            604,
+            624
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u010",
+          "layer": "paratext",
+          "text": "諮詢調掛",
+          "in_reading": false,
+          "bbox": [
+            598,
+            570,
+            624,
+            690
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reason": "前綴草書疊線",
+              "candidates": [
+                "諮詢調掛",
+                "評議調掛"
+              ],
+              "reading": "諮詢調掛"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u011",
+          "layer": "paratext",
+          "text": "教務課",
+          "in_reading": false,
+          "bbox": [
+            621,
+            580,
+            653,
+            691
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u012",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            597,
+            707,
+            653,
+            819
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "右下多枚小圓朱印與連筆押記分佈重疊，合為印押區，不猜其內容。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u013",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            536,
+            151,
+            570,
+            226
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "上框近右紅長方印有三列形，墨印殘缺難辨。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u014",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            447,
+            148,
+            489,
+            183
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "上框中央紅方印淡模糊。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u015",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            419,
+            390,
+            516,
+            462
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "幹事下方朱押跨欄，非普通楷字，不能可靠拆讀。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u016",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            622,
+            320,
+            660,
+            382
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "總理職名下紅色連筆押記，無可確認字。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u017",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            391,
+            419,
+            421,
+            450
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "醫學部長下紅圓印淡而糊。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u018",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            579,
+            610,
+            605,
+            636
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "庶務課下小圓印文字不能可靠辨識。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u019",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            663,
+            526,
+            681,
+            679
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "左葉靠折縫右緣紅字僅部分截見。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u020",
+          "layer": "paratext",
+          "text": "三百十一",
+          "in_reading": false,
+          "bbox": [
+            245,
+            337,
+            267,
+            379
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u021",
+          "layer": "paratext",
+          "text": "東京大學",
+          "in_reading": false,
+          "bbox": [
+            1070,
+            620,
+            1096,
+            809
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reason": "靠裝訂邊被切字形，末字部分入紙疊",
+              "candidates": [
+                "東京大學"
+              ],
+              "reading": "東京大學"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0001-u022",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            1238,
+            463,
+            1258,
+            495
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "右側襯紙灰色小圈符，未能確認內部是否字樣。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0001-u023",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            233,
+            606,
+            253,
+            791
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣其餘印字切損",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p2",
+      "label": "2",
+      "image_sha256": "9d3a0e2761a993751fbaf516a3f6e0e4adb2ff5067d71ae947fd71c5d8317902",
+      "state": "reviewed",
+      "note": "兩葉為前呈文後之案文，黑墨主欄與朱筆刪改、添字分層，近中央折縫一欄及末端塗改有難讀。紙緣青印及朱葉碼副文保留。",
+      "columns": [
+        {
+          "id": "p0002-u001",
+          "layer": "main",
+          "text": "ニ認可相成候ハヽ右按之通リ文部省ヘ御伺相成候致度",
+          "in_reading": true,
+          "bbox": [
+            1004,
+            244,
+            1046,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 24,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "御認可",
+                "右按",
+                "御伺相成候",
+                "上伺出致度候"
+              ],
+              "reading": "ニ認可相成候ハヽ右按之通リ文部省ヘ御伺相成候致度"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 24,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u002",
+          "layer": "main",
+          "text": "按",
+          "in_reading": true,
+          "bbox": [
+            938,
+            244,
+            981,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u003",
+          "layer": "main",
+          "text": "本學醫學部醫學々生試業之義從來毎學年及",
+          "in_reading": true,
+          "bbox": [
+            882,
+            244,
+            927,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u004",
+          "layer": "main",
+          "text": "學期試業並ニ第二年ノ終リニ施セル醫學理科試業之",
+          "in_reading": true,
+          "bbox": [
+            821,
+            244,
+            859,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 23,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "施セル",
+                "於ケル"
+              ],
+              "reading": "學期試業並ニ第二年ノ終リニ施セル醫學理科試業之"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u005",
+          "layer": "main",
+          "text": "三類ヲ以テ學級進退ヲ定メ成規ニ有之候處就中學年",
+          "in_reading": true,
+          "bbox": [
+            761,
+            244,
+            805,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 23,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "進退ヲ定メ",
+                "進退定メ"
+              ],
+              "reading": "三類ヲ以テ學級進退ヲ定メ成規ニ有之候處就中學年"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u006",
+          "layer": "main",
+          "text": "及學期試業之義ハ特ニ一定ノ規則無之ヨリ其實",
+          "in_reading": true,
+          "bbox": [
+            704,
+            244,
+            752,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 21,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "規則無之ヨリ",
+                "規則書"
+              ],
+              "reading": "及學期試業之義ハ特ニ一定ノ規則無之ヨリ其實"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u007",
+          "layer": "main",
+          "text": "施行方法ニ於テモ未完全之儘",
+          "in_reading": true,
+          "bbox": [
+            670,
+            244,
+            707,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 13,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "施行方法",
+                "務ノ方法"
+              ],
+              "reading": "施行方法ニ於テモ未完全之儘"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 13,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u008",
+          "layer": "main",
+          "text": "學年及學期試業ヲ設ケ精密ノ方法ヲ以テ學業ノ進否",
+          "in_reading": true,
+          "bbox": [
+            614,
+            244,
+            662,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u009",
+          "layer": "main",
+          "text": "ヲ檢閲スル於テ理科試業之義ハ年々重複ニ涉",
+          "in_reading": true,
+          "bbox": [
+            551,
+            244,
+            604,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 20,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "スル於テ",
+                "スル積",
+                "然ルニ"
+              ],
+              "reading": "ヲ檢閲スル於テ理科試業之義ハ年々重複ニ涉"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 4,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u010",
+          "layer": "main",
+          "text": "リ到底無効ニ屬スルヲ以テ自今該試業ハ廢シ學年ニ學",
+          "in_reading": true,
+          "bbox": [
+            495,
+            244,
+            542,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 24,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "屬スルヲ以テ",
+                "屬シ候ニ付"
+              ],
+              "reading": "リ到底無効ニ屬スルヲ以テ自今該試業ハ廢シ學年ニ學"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u011",
+          "layer": "main",
+          "text": "年及學期試業ヲ以テ學級進退定メ候上ハ其方法簡單",
+          "in_reading": true,
+          "bbox": [
+            440,
+            244,
+            487,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u012",
+          "layer": "main",
+          "text": "ニシテ事務上ノ便宜ニ適モ却テ學生一般學業",
+          "in_reading": true,
+          "bbox": [
+            383,
+            244,
+            428,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 20,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "便宜ニ適モ",
+                "便宜ト申述モ"
+              ],
+              "reading": "ニシテ事務上ノ便宜ニ適モ却テ學生一般學業"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 13,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u013",
+          "layer": "main",
+          "text": "奬勵之途ヲ立テ別册規則之通次學年ヨリ",
+          "in_reading": true,
+          "bbox": [
+            323,
+            244,
+            372,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 18,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "立テ",
+                "立ツル"
+              ],
+              "reading": "奬勵之途ヲ立テ別册規則之通次學年ヨリ"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 7,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u014",
+          "layer": "main",
+          "text": "實施致度此段至急御裁可有之度",
+          "in_reading": true,
+          "bbox": [
+            265,
+            244,
+            313,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 14,
+              "reason": "左右原稿草書及硃筆覆寫處不能全然落定",
+              "candidates": [
+                "實施致度",
+                "定施行致度"
+              ],
+              "reading": "實施致度此段至急御裁可有之度"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 14,
+              "reason": "草書連牽或朱筆覆疊處未能確讀是否尚有字",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u015",
+          "layer": "paratext",
+          "text": "五十九",
+          "in_reading": false,
+          "bbox": [
+            920,
+            248,
+            947,
+            540
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reason": "硃筆數字附近牽筆無法判斷",
+              "candidates": [
+                "五十九"
+              ],
+              "reading": "五十九"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "紅筆前端不清",
+              "extent": "unknown"
+            },
+            {
+              "offset": 3,
+              "reason": "紅筆末端不清",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u016",
+          "layer": "paratext",
+          "text": "施行",
+          "in_reading": false,
+          "bbox": [
+            849,
+            405,
+            878,
+            630
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "朱注上端淡墨",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u017",
+          "layer": "paratext",
+          "text": "從來",
+          "in_reading": false,
+          "bbox": [
+            795,
+            655,
+            825,
+            753
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reason": "首字草寫似從亦可能其他",
+              "candidates": [
+                "從來"
+              ],
+              "reading": "從來"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u018",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            690,
+            411,
+            715,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "右葉折縫紅筆添加與括線，保留未讀區。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u019",
+          "layer": "paratext",
+          "text": "規則",
+          "in_reading": false,
+          "bbox": [
+            640,
+            475,
+            665,
+            515
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u020",
+          "layer": "paratext",
+          "text": "却テ",
+          "in_reading": false,
+          "bbox": [
+            420,
+            300,
+            454,
+            609
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reason": "紅字草體讀形未定",
+              "candidates": [
+                "却テ"
+              ],
+              "reading": "却テ"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "reason": "紅筆連綴未能讀",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u021",
+          "layer": "paratext",
+          "text": "便",
+          "in_reading": false,
+          "bbox": [
+            355,
+            368,
+            391,
+            476
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "朱筆未清",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u022",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            353,
+            505,
+            397,
+            716
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "奬勵欄中下朱圈與重筆改寫，分列形跡重疊無法讀全，A一大範圍B兩相鄰小區合併。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u023",
+          "layer": "paratext",
+          "text": "次ニテ",
+          "in_reading": false,
+          "bbox": [
+            306,
+            378,
+            338,
+            691
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reason": "朱筆末假名形態不確",
+              "candidates": [
+                "次ニテ",
+                "次ミテ"
+              ],
+              "reading": "次ニテ"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u024",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            299,
+            379,
+            321,
+            484
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "最左欄旁紅色線條與略敷朱字，保留未讀。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u025",
+          "layer": "paratext",
+          "text": "三百十二",
+          "in_reading": false,
+          "bbox": [
+            248,
+            334,
+            264,
+            380
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0002-u026",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            1071,
+            605,
+            1094,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣印字截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0002-u027",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            233,
+            607,
+            252,
+            792
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣印字截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p3",
+      "label": "3",
+      "image_sha256": "3d780fa995c8757616b7cd1595c70f62dc872440492a664d39dc5349547ad464",
+      "state": "reviewed",
+      "note": "右葉落款與受文者以濃墨書成，月份後朱添十五日；其餘淡墨透自背面。左葉紅格題名及第一至第五條；第四條附近細紅註與紙緣印記另列，不推寫內容。",
+      "columns": [
+        {
+          "id": "p0003-u001",
+          "layer": "main",
+          "text": "明治十七年十一月十五日東京大學總理加藤弘之",
+          "in_reading": true,
+          "bbox": [
+            996,
+            280,
+            1038,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_color_note": "日期「十五日」為朱墨，與同欄黑墨合讀；後列獨立朱添定位不重入閱讀版。"
+        },
+        {
+          "id": "p0003-u002",
+          "layer": "main",
+          "text": "文部卿福岡孝弟殿",
+          "in_reading": true,
+          "bbox": [
+            936,
+            280,
+            978,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u003",
+          "layer": "main",
+          "text": "東京大學醫學部醫學々生學年及ヒ學期試業",
+          "in_reading": true,
+          "bbox": [
+            635,
+            236,
+            666,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u004",
+          "layer": "main",
+          "text": "規則",
+          "in_reading": true,
+          "bbox": [
+            611,
+            236,
+            642,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u005",
+          "layer": "main",
+          "text": "第一條東京大學醫學部ニ於テ後條ニ掲クル",
+          "in_reading": true,
+          "bbox": [
+            581,
+            236,
+            611,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u006",
+          "layer": "main",
+          "text": "規則ニ據リ學生ノ學年及學期試業ヲ施行ス",
+          "in_reading": true,
+          "bbox": [
+            549,
+            236,
+            579,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u007",
+          "layer": "main",
+          "text": "ルモノトス",
+          "in_reading": true,
+          "bbox": [
+            519,
+            236,
+            549,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u008",
+          "layer": "main",
+          "text": "第二條學年試業時期ハ十一月八日ヨリ始メ",
+          "in_reading": true,
+          "bbox": [
+            485,
+            236,
+            518,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u009",
+          "layer": "main",
+          "text": "凡ソ二週ニシテ終ル學期試業時期ハ五月八",
+          "in_reading": true,
+          "bbox": [
+            452,
+            236,
+            484,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u010",
+          "layer": "main",
+          "text": "日ヨリ始メ凡ソ二週ニシテ終ルモノトス",
+          "in_reading": true,
+          "bbox": [
+            420,
+            236,
+            453,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u011",
+          "layer": "main",
+          "text": "第三條試業方法ハ口答筆答ノ二類トス",
+          "in_reading": true,
+          "bbox": [
+            388,
+            236,
+            421,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u012",
+          "layer": "main",
+          "text": "第四條學年試業ニ於テハ本學年中ニ履修セ",
+          "in_reading": true,
+          "bbox": [
+            352,
+            236,
+            389,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u013",
+          "layer": "main",
+          "text": "シ諸課目ノ試業ヲ受ケシム",
+          "in_reading": true,
+          "bbox": [
+            321,
+            236,
+            354,
+            805
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u014",
+          "layer": "main",
+          "text": "第五條學期試業ニ於テハ本學期中ニ履修セ",
+          "in_reading": true,
+          "bbox": [
+            287,
+            236,
+            322,
+            806
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u015",
+          "layer": "main",
+          "text": "シ諸課目ノ試業ヲ受ケシム但夏學期ニハ學",
+          "in_reading": true,
+          "bbox": [
+            255,
+            236,
+            289,
+            807
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u016",
+          "layer": "paratext",
+          "text": "十五日",
+          "in_reading": false,
+          "bbox": [
+            1001,
+            394,
+            1036,
+            475
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-date-insertion"
+        },
+        {
+          "id": "p0003-u017",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            337,
+            449,
+            356,
+            555
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "第四條受ケシム旁朱線及極細朱字，不能確認完整字形。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0003-u018",
+          "layer": "paratext",
+          "text": "三百十三",
+          "in_reading": false,
+          "bbox": [
+            244,
+            285,
+            264,
+            340
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0003-u019",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            1076,
+            604,
+            1095,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣印字截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0003-u020",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            232,
+            603,
+            255,
+            782
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣印字截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p4",
+      "label": "4",
+      "image_sha256": "4aa8d214f51934717c3689d591b6b47268b34c7b904fb13ca582432fbae8ac26",
+      "state": "reviewed",
+      "note": "對開紅格續第五條，第六至第十二條：各條號、十點最高分及小數區間逐欄回圖。括注小字與頂紅批另處理，格內淡影非本面正文。",
+      "columns": [
+        {
+          "id": "p0004-u001",
+          "layer": "main",
+          "text": "期試業ヲ止メ單ニ學年試業ヲ施行ス",
+          "in_reading": true,
+          "bbox": [
+            1033,
+            238,
+            1066,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u002",
+          "layer": "main",
+          "text": "第六條學生ノ學期試業又ハ學年試業ノ評點",
+          "in_reading": true,
+          "bbox": [
+            1000,
+            238,
+            1035,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u003",
+          "layer": "main",
+          "text": "ヲ附スルニ各十點ヲ以テ最高點トス",
+          "in_reading": true,
+          "bbox": [
+            969,
+            238,
+            1001,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u004",
+          "layer": "main",
+          "text": "第七條實地課目ハ其學期中學生日常從事ノ",
+          "in_reading": true,
+          "bbox": [
+            937,
+            238,
+            968,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u005",
+          "layer": "main",
+          "text": "課業ヲ檢察シテ評點ヲ下シ亦十點ヲ最高點",
+          "in_reading": true,
+          "bbox": [
+            902,
+            238,
+            934,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u006",
+          "layer": "main",
+          "text": "トス",
+          "in_reading": true,
+          "bbox": [
+            871,
+            238,
+            901,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u007",
+          "layer": "main",
+          "text": "第八條一課目ノ學期評點ハ毎學期ノ終ニ於",
+          "in_reading": true,
+          "bbox": [
+            840,
+            238,
+            873,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u008",
+          "layer": "main",
+          "text": "テ平常課業ノ評點ト學期試業ノ評點（夏學期ハ學年",
+          "in_reading": true,
+          "bbox": [
+            808,
+            238,
+            842,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u009",
+          "layer": "main",
+          "text": "試業ノ評點）ト合シテ二ヲ以テ除シテ定ムルモノ",
+          "in_reading": true,
+          "bbox": [
+            775,
+            238,
+            807,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u010",
+          "layer": "main",
+          "text": "トス",
+          "in_reading": true,
+          "bbox": [
+            744,
+            238,
+            774,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u011",
+          "layer": "main",
+          "text": "算法ニ因テ平均數ヲ定ムル左ノ如シ",
+          "in_reading": true,
+          "bbox": [
+            711,
+            238,
+            741,
+            817
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 16,
+              "reason": "細筆、舊字或括注局部字形未能完全裁定",
+              "candidates": [
+                "算法",
+                "算術"
+              ],
+              "reading": "算法ニ因テ平均數ヲ定ムル左ノ如シ"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u012",
+          "layer": "main",
+          "text": "一、五乃至二、四ノ點數ヲ得ル時ハ則チ二點",
+          "in_reading": true,
+          "bbox": [
+            690,
+            238,
+            720,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u013",
+          "layer": "main",
+          "text": "トシ二、五乃至三、四ノ點數ヲ得ル時ハ則チ",
+          "in_reading": true,
+          "bbox": [
+            673,
+            238,
+            703,
+            817
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u014",
+          "layer": "main",
+          "text": "三點トシ三、五乃至四、四ヲ得ル時ハ則チ四",
+          "in_reading": true,
+          "bbox": [
+            637,
+            236,
+            667,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u015",
+          "layer": "main",
+          "text": "點トス余ハ之ニ倣フ",
+          "in_reading": true,
+          "bbox": [
+            610,
+            236,
+            640,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 9,
+              "reason": "細筆、舊字或括注局部字形未能完全裁定",
+              "candidates": [
+                "余",
+                "餘",
+                "倣",
+                "傚"
+              ],
+              "reading": "點トス余ハ之ニ倣フ"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u016",
+          "layer": "main",
+          "text": "但平常課業ノ評點ヲ附セサル課目ハ學期",
+          "in_reading": true,
+          "bbox": [
+            580,
+            236,
+            611,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u017",
+          "layer": "main",
+          "text": "試業ノ成績ノミヲ以テ定ムルモノトス",
+          "in_reading": true,
+          "bbox": [
+            548,
+            236,
+            579,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u018",
+          "layer": "main",
+          "text": "第九條一課目ノ學年評點ハ毎學年ノ終リニ",
+          "in_reading": true,
+          "bbox": [
+            516,
+            236,
+            550,
+            814
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u019",
+          "layer": "main",
+          "text": "於テ二學期ノ評點ヲ平均シテ定ムルモノト",
+          "in_reading": true,
+          "bbox": [
+            485,
+            236,
+            517,
+            814
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u020",
+          "layer": "main",
+          "text": "ス",
+          "in_reading": true,
+          "bbox": [
+            454,
+            236,
+            484,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u021",
+          "layer": "main",
+          "text": "第十條學期總課目評點ハ各課目ノ學期評點",
+          "in_reading": true,
+          "bbox": [
+            418,
+            236,
+            451,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u022",
+          "layer": "main",
+          "text": "ヲ平均シテ定ムルモノトス",
+          "in_reading": true,
+          "bbox": [
+            387,
+            236,
+            422,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u023",
+          "layer": "main",
+          "text": "第十一條一學年總課目評點ハ各課目ノ學年",
+          "in_reading": true,
+          "bbox": [
+            356,
+            236,
+            390,
+            814
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u024",
+          "layer": "main",
+          "text": "評點（第九條ニ據リ得ルモノ）ヲ平均シテ定ムルモノトス",
+          "in_reading": true,
+          "bbox": [
+            324,
+            236,
+            357,
+            815
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 26,
+              "reason": "細筆、舊字或括注局部字形未能完全裁定",
+              "candidates": [
+                "據リ得ルモノ",
+                "據リテ定メタルモノ"
+              ],
+              "reading": "評點（第九條ニ據リ得ルモノ）ヲ平均シテ定ムルモノトス"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u025",
+          "layer": "main",
+          "text": "第十二條毎學期ノ終リニ於テ各教員ハ其課",
+          "in_reading": true,
+          "bbox": [
+            291,
+            236,
+            322,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u026",
+          "layer": "main",
+          "text": "目ノ學期評點ヲ總理ニ申報スルモノトス",
+          "in_reading": true,
+          "bbox": [
+            256,
+            236,
+            289,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u027",
+          "layer": "paratext",
+          "text": "受持",
+          "in_reading": false,
+          "bbox": [
+            316,
+            766,
+            331,
+            802
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reason": "細字受持候選，第一字疊墨",
+              "candidates": [
+                "受持"
+              ],
+              "reading": "受持"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u028",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            249,
+            112,
+            355,
+            235
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "左葉上緣三朱細欄被影像頁緣裁斷，殘字無法判定；整組同一批示區，A一框B三框。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0004-u029",
+          "layer": "paratext",
+          "text": "三百十四",
+          "in_reading": false,
+          "bbox": [
+            244,
+            286,
+            263,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0004-u030",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            1072,
+            603,
+            1090,
+            786
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0004-u031",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            232,
+            599,
+            253,
+            793
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "紙緣截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p5",
+      "label": "5",
+      "image_sha256": "0f441779460046879175b37363f1945d291c5e60f9a67b5bf99136eb64bb2705",
+      "state": "reviewed",
+      "note": "右葉續第十二、十三至十四條，紅色條次改寫保留為副文；跨兩葉五橫格考績表按原格保存，從右向左各直欄、由上至下各格；所有空格不補，細括註有疑處標明。左葉第十五條及紙籤「此條ヲ除ク」各自保留，非把草稿逕改為修訂後定本。閱讀版只收連續主文，表格完整定位見JSON及對照純文字。",
+      "columns": [
+        {
+          "id": "p0005-u001",
+          "layer": "main",
+          "text": "但シ實地課目ノミヲ受持ノ教員ハ其課ニ限",
+          "in_reading": true,
+          "bbox": [
+            1033,
+            238,
+            1068,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u002",
+          "layer": "main",
+          "text": "リ平常課業評點ノミヲ申報スルモノトス",
+          "in_reading": true,
+          "bbox": [
+            1001,
+            238,
+            1032,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u003",
+          "layer": "main",
+          "text": "第十三條學期及學年ノ終リニ於テ各課目ノ",
+          "in_reading": true,
+          "bbox": [
+            968,
+            238,
+            999,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u004",
+          "layer": "main",
+          "text": "評點及總課目評點ヲ詳記シテ之ヲ掲示スル",
+          "in_reading": true,
+          "bbox": [
+            934,
+            238,
+            967,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u005",
+          "layer": "main",
+          "text": "モノトス",
+          "in_reading": true,
+          "bbox": [
+            903,
+            238,
+            933,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u006",
+          "layer": "main",
+          "text": "第十四條毎學年ノ終リニ於テ左表ノ定規ニ",
+          "in_reading": true,
+          "bbox": [
+            869,
+            238,
+            903,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u007",
+          "layer": "main",
+          "text": "從リ學生等級ヲ進退スヘシ",
+          "in_reading": true,
+          "bbox": [
+            835,
+            238,
+            872,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u008",
+          "layer": "main",
+          "text": "但試業ニ合格セサル者ハ何等ノ事由ニ拘",
+          "in_reading": true,
+          "bbox": [
+            805,
+            238,
+            840,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u009",
+          "layer": "main",
+          "text": "ハラス再試業ヲ受クルヲ得サルモノト",
+          "in_reading": true,
+          "bbox": [
+            770,
+            238,
+            807,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u010",
+          "layer": "main",
+          "text": "ス",
+          "in_reading": true,
+          "bbox": [
+            740,
+            238,
+            770,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u011",
+          "layer": "paratext",
+          "text": "二",
+          "in_reading": false,
+          "bbox": [
+            977,
+            295,
+            1007,
+            314
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-replacement",
+          "replaces": "三"
+        },
+        {
+          "id": "p0005-u012",
+          "layer": "paratext",
+          "text": "三",
+          "in_reading": false,
+          "bbox": [
+            882,
+            295,
+            914,
+            314
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-replacement",
+          "replaces": "四"
+        },
+        {
+          "id": "p0005-u013",
+          "layer": "paratext",
+          "text": "□",
+          "in_reading": false,
+          "bbox": [
+            946,
+            108,
+            1083,
+            234
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "右葉頂部朱字跨數欄且上緣截斷，朱圈多重，保留未知。",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0005-u014",
+          "layer": "paratext",
+          "text": "此條ヲ除ク",
+          "in_reading": false,
+          "bbox": [
+            370,
+            110,
+            447,
+            226
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-delete-instruction"
+        },
+        {
+          "id": "p0005-u015",
+          "layer": "table",
+          "text": "總評點平均數",
+          "in_reading": false,
+          "bbox": [
+            717,
+            289,
+            746,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 1,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u016",
+          "layer": "table",
+          "text": "試業ニ合格セサル課目ノ數",
+          "in_reading": false,
+          "bbox": [
+            717,
+            357,
+            746,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 1,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u017",
+          "layer": "table",
+          "text": "一課目ノ學年評點五以下ノモノ最下點次點",
+          "in_reading": false,
+          "bbox": [
+            717,
+            437,
+            746,
+            578
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 19,
+              "reason": "第四橫格的小字形似次亦似下",
+              "candidates": [
+                "次點",
+                "下點"
+              ],
+              "reading": "一課目ノ學年評點五以下ノモノ最下點次點"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 1,
+          "table_row_from_top": 3,
+          "table_rows_spanned": [
+            3,
+            4
+          ],
+          "table_subheaders": [
+            {
+              "text": "一課目ノ學年評點五以下ノモノ",
+              "bbox": [
+                730,
+                437,
+                746,
+                578
+              ]
+            },
+            {
+              "text": "最下點",
+              "bbox": [
+                717,
+                437,
+                730,
+                509
+              ]
+            },
+            {
+              "text": "次點",
+              "bbox": [
+                717,
+                509,
+                730,
+                578
+              ],
+              "certainty": "uncertain"
+            }
+          ]
+        },
+        {
+          "id": "p0005-u018",
+          "layer": "table",
+          "text": "處分",
+          "in_reading": false,
+          "bbox": [
+            717,
+            578,
+            746,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 1,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u019",
+          "layer": "table",
+          "text": "六以上",
+          "in_reading": false,
+          "bbox": [
+            695,
+            289,
+            716,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 2,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u020",
+          "layer": "table",
+          "text": "及第",
+          "in_reading": false,
+          "bbox": [
+            695,
+            578,
+            716,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 2,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u021",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            682,
+            289,
+            695,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 3,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u022",
+          "layer": "table",
+          "text": "一課目",
+          "in_reading": false,
+          "bbox": [
+            682,
+            357,
+            695,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 3,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u023",
+          "layer": "table",
+          "text": "五",
+          "in_reading": false,
+          "bbox": [
+            682,
+            437,
+            695,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 3,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u024",
+          "layer": "table",
+          "text": "仝上",
+          "in_reading": false,
+          "bbox": [
+            682,
+            578,
+            695,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 3,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u025",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            641,
+            289,
+            664,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 4,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u026",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            641,
+            357,
+            664,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 4,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u027",
+          "layer": "table",
+          "text": "四以下",
+          "in_reading": false,
+          "bbox": [
+            641,
+            437,
+            664,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 4,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u028",
+          "layer": "table",
+          "text": "落第（其科ノ學年試業ノ點數六以上ナル時ハ）及第",
+          "in_reading": false,
+          "bbox": [
+            641,
+            578,
+            664,
+            755
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 23,
+              "reason": "括註細筆模糊，數字六可見，其科前後難全判",
+              "candidates": [
+                "其科",
+                "點數六以上ナル時ハ"
+              ],
+              "reading": "落第（其科ノ學年試業ノ點數六以上ナル時ハ）及第"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 4,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u029",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            615,
+            289,
+            639,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 5,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u030",
+          "layer": "table",
+          "text": "二課目",
+          "in_reading": false,
+          "bbox": [
+            615,
+            357,
+            639,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 5,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u031",
+          "layer": "table",
+          "text": "五",
+          "in_reading": false,
+          "bbox": [
+            615,
+            437,
+            639,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 5,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u032",
+          "layer": "table",
+          "text": "及第",
+          "in_reading": false,
+          "bbox": [
+            615,
+            578,
+            639,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 5,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u033",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            584,
+            289,
+            615,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 6,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u034",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            584,
+            357,
+            615,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 6,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u035",
+          "layer": "table",
+          "text": "四",
+          "in_reading": false,
+          "bbox": [
+            584,
+            437,
+            615,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 6,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u036",
+          "layer": "table",
+          "text": "五",
+          "in_reading": false,
+          "bbox": [
+            584,
+            509,
+            615,
+            578
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 6,
+          "table_row_from_top": 4
+        },
+        {
+          "id": "p0005-u037",
+          "layer": "table",
+          "text": "落第（二課目共ニ學年或ハ學期試業ノ一ニ於テ其評點六以上ナル時ハ）及第",
+          "in_reading": false,
+          "bbox": [
+            584,
+            578,
+            615,
+            755
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 34,
+              "reason": "括註細字草筆重疊，逐句候選，未作確定讀",
+              "candidates": [
+                "二課目共ニ學年或ハ學期試業ノ一ニ於テ其評點六以上ナル時ハ"
+              ],
+              "reading": "落第（二課目共ニ學年或ハ學期試業ノ一ニ於テ其評點六以上ナル時ハ）及第"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 6,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u038",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            552,
+            289,
+            582,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 7,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u039",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            552,
+            357,
+            582,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 7,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u040",
+          "layer": "table",
+          "text": "四以下",
+          "in_reading": false,
+          "bbox": [
+            552,
+            437,
+            582,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 7,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u041",
+          "layer": "table",
+          "text": "落第",
+          "in_reading": false,
+          "bbox": [
+            552,
+            578,
+            582,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 7,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u042",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            519,
+            289,
+            552,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 8,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u043",
+          "layer": "table",
+          "text": "三課目以上",
+          "in_reading": false,
+          "bbox": [
+            519,
+            357,
+            552,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 8,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u044",
+          "layer": "table",
+          "text": "五",
+          "in_reading": false,
+          "bbox": [
+            519,
+            437,
+            552,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 8,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u045",
+          "layer": "table",
+          "text": "落第（學年評點五以下ノ課目ノ）及第",
+          "in_reading": false,
+          "bbox": [
+            519,
+            578,
+            552,
+            755
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 17,
+              "reason": "括註已讀前列亦有疑",
+              "candidates": [
+                "學年評點五以下ノ課目ノ"
+              ],
+              "reading": "落第（學年評點五以下ノ課目ノ）及第"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 14,
+              "reason": "小括註中央與左兩細行墨筆極小，未可靠辨識，缺字數未知",
+              "extent": "unknown"
+            }
+          ],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 8,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u046",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            487,
+            289,
+            519,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 9,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u047",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            487,
+            357,
+            519,
+            437
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 9,
+          "table_row_from_top": 2
+        },
+        {
+          "id": "p0005-u048",
+          "layer": "table",
+          "text": "四以下",
+          "in_reading": false,
+          "bbox": [
+            487,
+            437,
+            519,
+            509
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 9,
+          "table_row_from_top": 3
+        },
+        {
+          "id": "p0005-u049",
+          "layer": "table",
+          "text": "落第",
+          "in_reading": false,
+          "bbox": [
+            487,
+            578,
+            519,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 9,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u050",
+          "layer": "table",
+          "text": "五以下",
+          "in_reading": false,
+          "bbox": [
+            457,
+            289,
+            489,
+            357
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 10,
+          "table_row_from_top": 1
+        },
+        {
+          "id": "p0005-u051",
+          "layer": "table",
+          "text": "仝",
+          "in_reading": false,
+          "bbox": [
+            457,
+            578,
+            489,
+            755
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "table_id": "advancement-table",
+          "table_column_from_right": 10,
+          "table_row_from_top": 5
+        },
+        {
+          "id": "p0005-u052",
+          "layer": "main",
+          "text": "第十五條疾病事故ニ由リ學年試業或ハ學期",
+          "in_reading": true,
+          "bbox": [
+            425,
+            236,
+            457,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u053",
+          "layer": "main",
+          "text": "試業ニ欠席セシ者ハ次學期ノ始メ一週内ニ",
+          "in_reading": true,
+          "bbox": [
+            392,
+            236,
+            424,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u054",
+          "layer": "main",
+          "text": "特別試業ヲ受ケシム但特別試業ヲ受ケタル",
+          "in_reading": true,
+          "bbox": [
+            359,
+            236,
+            391,
+            813
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 19,
+              "reason": "末受ケタル或受クル字形連寫",
+              "candidates": [
+                "受ケタル",
+                "受クル"
+              ],
+              "reading": "特別試業ヲ受ケシム但特別試業ヲ受ケタル"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u055",
+          "layer": "main",
+          "text": "各課目ノ評點ヨリ各一點ヲ減却スヘシ若シ",
+          "in_reading": true,
+          "bbox": [
+            326,
+            236,
+            359,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u056",
+          "layer": "main",
+          "text": "特別ノ學年試業ニモ亦欠席スル者ハ落第ト",
+          "in_reading": true,
+          "bbox": [
+            292,
+            236,
+            324,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u057",
+          "layer": "main",
+          "text": "ス",
+          "in_reading": true,
+          "bbox": [
+            261,
+            236,
+            291,
+            813
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u058",
+          "layer": "paratext",
+          "text": "三百十五",
+          "in_reading": false,
+          "bbox": [
+            244,
+            285,
+            263,
+            359
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0005-u059",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            1074,
+            597,
+            1093,
+            791
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "裝訂邊截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0005-u060",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            231,
+            600,
+            254,
+            794
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "裝訂邊截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://uta.u-tokyo.ac.jp/uta/iiif/2/aba9263ca6466ddf524954523b68880c/canvas/p6",
+      "label": "6",
+      "image_sha256": "f93d75ef20a3c63f9fdc8b9c77750a9980a1488ea36df38ed09d7361b3cbf983",
+      "state": "reviewed",
+      "note": "右葉續第十六、十七條及但書，黑底稿與朱修改分列，淡透墨未轉錄。左葉為另一藍格寄宿舎公牘，不屬試業規則；僅留相鄰件定位和可辨片段，未把它當作本件已完成的全文或閱讀正文。",
+      "columns": [
+        {
+          "id": "p0006-u001",
+          "layer": "main",
+          "text": "第十六條特別ノ學期試業ニモ欠席スル者ハ",
+          "in_reading": true,
+          "bbox": [
+            1034,
+            237,
+            1065,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u002",
+          "layer": "main",
+          "text": "學年試業ノ際學期學年試業ヲ併セテ施行ス",
+          "in_reading": true,
+          "bbox": [
+            1000,
+            237,
+            1033,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u003",
+          "layer": "main",
+          "text": "第十七條第十四條ノ定規ニ據リ落第スル者",
+          "in_reading": true,
+          "bbox": [
+            965,
+            237,
+            1000,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u004",
+          "layer": "main",
+          "text": "ハ次學年ノ始メヨリ原級ノ全課目ヲ再修セ",
+          "in_reading": true,
+          "bbox": [
+            935,
+            237,
+            966,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u005",
+          "layer": "main",
+          "text": "シム",
+          "in_reading": true,
+          "bbox": [
+            902,
+            237,
+            932,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u006",
+          "layer": "main",
+          "text": "但二學年ヲ越ルモ猶同級ニ止マル者ハ何",
+          "in_reading": true,
+          "bbox": [
+            869,
+            237,
+            901,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u007",
+          "layer": "main",
+          "text": "等ノ事由ニ拘ハラス退學セシムルモノト",
+          "in_reading": true,
+          "bbox": [
+            837,
+            237,
+            870,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u008",
+          "layer": "main",
+          "text": "ス",
+          "in_reading": true,
+          "bbox": [
+            807,
+            237,
+            837,
+            818
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u009",
+          "layer": "paratext",
+          "text": "四",
+          "in_reading": false,
+          "bbox": [
+            992,
+            291,
+            1009,
+            311
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-replacement",
+          "replaces": "七"
+        },
+        {
+          "id": "p0006-u010",
+          "layer": "paratext",
+          "text": "三",
+          "in_reading": false,
+          "bbox": [
+            992,
+            442,
+            1009,
+            461
+          ],
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "kind": "red-replacement",
+          "replaces": "四"
+        },
+        {
+          "id": "p0006-u011",
+          "layer": "paratext",
+          "text": "ニ据置キ",
+          "in_reading": false,
+          "bbox": [
+            911,
+            548,
+            937,
+            683
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reason": "朱字殘，未確定据與級等字形",
+              "candidates": [
+                "ニ据置キ",
+                "二級ニ置キ"
+              ],
+              "reading": "ニ据置キ"
+            }
+          ],
+          "gaps": [],
+          "marks": []
+        },
+        {
+          "id": "p0006-u012",
+          "layer": "paratext",
+          "text": "條モ除ク",
+          "in_reading": false,
+          "bbox": [
+            1000,
+            109,
+            1077,
+            206
+          ],
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 4,
+              "reason": "「モ」似原筆，另列ヲ候選；左字除草形不明",
+              "candidates": [
+                "條モ除ク",
+                "條ヲ除ク"
+              ],
+              "reading": "條モ除ク"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "reason": "頂端被裁切，前綴未知",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0006-u013",
+          "layer": "paratext",
+          "text": "東",
+          "in_reading": false,
+          "bbox": [
+            1070,
+            599,
+            1089,
+            790
+          ],
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 1,
+              "reason": "裝訂紙緣截斷",
+              "extent": "unknown"
+            }
+          ],
+          "marks": []
+        },
+        {
+          "id": "p0006-u014",
+          "layer": "adjacent-record",
+          "text": "總理同心得同補助幹事各學部長寄宿舎ハ教員中志願之者ニ兼任ハ議席ヲ通シ伺可相成哉庶務課理學部事務係寄宿課監督教務課會計課三百十六",
+          "in_reading": false,
+          "bbox": [
+            240,
+            133,
+            664,
+            828
+          ],
+          "uncertainties": [
+            {
+              "start": 14,
+              "end": 28,
+              "reason": "相鄰案草書只保留可辨片段",
+              "candidates": [],
+              "reading": "寄宿舎ハ教員中志願之者ニ兼任"
+            },
+            {
+              "start": 28,
+              "end": 39,
+              "reason": "相鄰案局部連筆不明，並非全文辨讀",
+              "candidates": [],
+              "reading": "ハ議席ヲ通シ伺可相成哉"
+            },
+            {
+              "start": 42,
+              "end": 45,
+              "reason": "相鄰案局部連筆不明，並非全文辨讀",
+              "candidates": [],
+              "reading": "理學部"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 28,
+              "reason": "相鄰案末端小字與筆畫不明，不屬本件，未作完整轉錄",
+              "extent": "unknown"
+            },
+            {
+              "offset": 63,
+              "reason": "相鄰葉多處朱押、印章、細字及疊紙印未全讀；物理區在JSON標明，不猜字數",
+              "extent": "unknown"
+            }
+          ],
+          "marks": [],
+          "scope": "adjacent-document-excluded-from-target",
+          "coverage": "incidental fragments only, not independently completed",
+          "source_fragments": [
+            {
+              "text": "總理",
+              "span": [
+                0,
+                2
+              ],
+              "bbox": [
+                615,
+                260,
+                651,
+                398
+              ]
+            },
+            {
+              "text": "同心得",
+              "span": [
+                2,
+                5
+              ],
+              "bbox": [
+                562,
+                261,
+                600,
+                384
+              ]
+            },
+            {
+              "text": "同補助",
+              "span": [
+                5,
+                8
+              ],
+              "bbox": [
+                500,
+                261,
+                537,
+                390
+              ]
+            },
+            {
+              "text": "幹事",
+              "span": [
+                8,
+                10
+              ],
+              "bbox": [
+                438,
+                274,
+                478,
+                383
+              ]
+            },
+            {
+              "text": "各學部長",
+              "span": [
+                10,
+                14
+              ],
+              "bbox": [
+                381,
+                279,
+                419,
+                423
+              ]
+            },
+            {
+              "text": "寄宿舎ハ教員中志願之者ニ兼任",
+              "span": [
+                14,
+                28
+              ],
+              "bbox": [
+                326,
+                280,
+                370,
+                790
+              ]
+            },
+            {
+              "text": "ハ議席ヲ通シ伺可相成哉",
+              "span": [
+                28,
+                39
+              ],
+              "bbox": [
+                254,
+                280,
+                300,
+                670
+              ]
+            },
+            {
+              "text": "庶務課",
+              "span": [
+                39,
+                42
+              ],
+              "bbox": [
+                620,
+                525,
+                651,
+                655
+              ]
+            },
+            {
+              "text": "理學部",
+              "span": [
+                42,
+                45
+              ],
+              "bbox": [
+                595,
+                536,
+                626,
+                692
+              ]
+            },
+            {
+              "text": "事務係",
+              "span": [
+                45,
+                48
+              ],
+              "bbox": [
+                563,
+                607,
+                598,
+                743
+              ]
+            },
+            {
+              "text": "寄宿課監督",
+              "span": [
+                48,
+                53
+              ],
+              "bbox": [
+                502,
+                480,
+                538,
+                667
+              ]
+            },
+            {
+              "text": "教務課",
+              "span": [
+                53,
+                56
+              ],
+              "bbox": [
+                438,
+                521,
+                480,
+                655
+              ]
+            },
+            {
+              "text": "會計課",
+              "span": [
+                56,
+                59
+              ],
+              "bbox": [
+                380,
+                521,
+                419,
+                648
+              ]
+            },
+            {
+              "text": "三百十六",
+              "span": [
+                59,
+                63
+              ],
+              "bbox": [
+                243,
+                343,
+                263,
+                391
+              ]
+            }
+          ],
+          "unread_or_uncertain_seal_regions": [
+            [
+              550,
+              190,
+              576,
+              224
+            ],
+            [
+              625,
+              288,
+              651,
+              322
+            ],
+            [
+              565,
+              390,
+              591,
+              424
+            ],
+            [
+              508,
+              401,
+              534,
+              435
+            ],
+            [
+              400,
+              414,
+              426,
+              448
+            ],
+            [
+              392,
+              476,
+              418,
+              510
+            ],
+            [
+              504,
+              735,
+              530,
+              769
+            ],
+            [
+              454,
+              733,
+              480,
+              767
+            ],
+            [
+              390,
+              694,
+              416,
+              728
+            ],
+            [
+              392,
+              731,
+              418,
+              765
+            ],
+            [
+              567,
+              773,
+              593,
+              807
+            ],
+            [
+              624,
+              678,
+              650,
+              712
+            ],
+            [
+              624,
+              784,
+              650,
+              818
+            ],
+            [
+              244,
+              344,
+              262,
+              388
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25113178",
+  "concept_doi": "10.5281/zenodo.25113177"
+}

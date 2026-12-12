@@ -1,0 +1,35 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《医学部学年及学期試業規則之件》（東京大學文書館 S0001/Mo077/0066）轉錄 / Regulations for Annual and Term Examinations of the Medical Faculty: Transcription from The University of Tokyo Archives",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "This 1884 archival file concerns proposed annual and term examination regulations of the Medical Faculty at the University of Tokyo. The material documents the timing and forms of examinations, evaluation of coursework, and rules governing academic progression, with administrative annotations. The dataset includes transcription aligned to 6 official image canvases, diplomatic and reading TXT, JSON, TEI XML, and anchored annotations. Uncertain readings are retained. No expert validation is claimed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫學教育",
+    "Medical Education",
+    "大學史",
+    "History of Universities",
+    "教育行政",
+    "Educational Administration",
+    "明治時代",
+    "Meiji Era",
+    "日本",
+    "Japan",
+    "史料轉錄",
+    "Text Transcription"
+  ],
+  "doi": "10.5281/zenodo.25113178",
+  "url": "https://doi.org/10.5281/zenodo.25113178"
+}
